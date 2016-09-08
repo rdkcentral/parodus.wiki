@@ -15,7 +15,7 @@ Name | Type | Origin
 `/webpa-protocol` | string | Provided by the program internally.
 `/webpa-url` | string | From the configuration file if available, or command-line `--webpa-url` if not available otherwise.
 `/webpa-uuid` | string | From the configuration file if available or empty string otherwise.
-`/webpa-ping-time` | number | command-line `--webpa-ping-time`
+`/webpa-ping-timeout` | number | command-line `--webpa-ping-timeout`
 `/webpa-backoff-max` | number | command-line `--webpa-backoff-max`
 `/webpa-inteface-used` | string | command-line `--webpa-interface-list=eth0,erouter0,brlan0` which is a list of interfaces to try, in order.
 `/tags/${name}` | string | Starts off initially as empty, populated via CRUD interface.  Stored in the configuration file each time values change or expire.
