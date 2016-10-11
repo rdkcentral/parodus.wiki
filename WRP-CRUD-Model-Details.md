@@ -20,3 +20,6 @@ Name | Type | Origin
 `/webpa-inteface-used` | string | command-line `--webpa-interface-list=eth0,erouter0,brlan0` which is a list of interfaces to try, in order.
 `/tags/${name}` | string | Starts off initially as empty, populated via CRUD interface.  Stored in the configuration file each time values change or expire.
 `/tags/${name}/expires` | number | Same as `/tags/${name}`
+
+## Notes
+The `webpa-backoff` count shall start at 2 so we have some gap between the trys.
