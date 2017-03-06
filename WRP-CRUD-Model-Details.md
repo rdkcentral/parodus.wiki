@@ -12,7 +12,7 @@ Name | Type | Origin | In Convey Header?
 `/fw-name` | string | command-line `--fw-name` | yes
 `/boot-time` | number | command-line `--boot-time` | yes
 `/local-url` | string | command-line `--parodus-local-url` | no
-`/discovery-url` | string | command-line `--service-discovery-url` | no
+`/service-discovery-url` | string | command-line `--service-discovery-url` | no
 `/webpa-last-reconnect-reason` | string | Determined internally.  Initially starts as `webpa_process_starts` and changes based on system conditions.  Not stored. | yes
 `/webpa-protocol` | string | Provided by the program internally. | yes
 `/webpa-url` | string | From the configuration file if available, or command-line `--webpa-url` if not available otherwise. | no
