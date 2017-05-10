@@ -456,8 +456,6 @@ The device interface being used to connect to the cloud.
 
 · **LIBPARODUS:** nanomsg client, provides connectivity to parodus services, acts as parodus client (ref. [libparodus](https://github.com/Comcast/libparodus)).
 
-· **PARODUS**: WebPA client coordinator (ref. [parodus](https://github.com/Comcast/parodus)).
-
 </div>
 
 </div>
