@@ -8,7 +8,7 @@ Name | Type | Origin | In Convey Header? | Persisted In File?
 `/hw-serial-number` | string | command-line `--hw-serial-number` | yes | no
 `/hw-manufacturer` | string | command-line `--hw-manufacturer` | yes | no
 `/hw-mac` | string | command-line `--hw-mac` | no | no
-`/hw-last-reboot-reason` | string | command-line `--hw-mac` | yes | no
+`/hw-last-reboot-reason` | string | command-line `--hw-last-reboot-reason` | yes | no
 `/fw-name` | string | command-line `--fw-name` | yes | no
 `/boot-time` | number | command-line `--boot-time` | yes | no
 `/local-url` | string | command-line `--parodus-local-url` | no | no
